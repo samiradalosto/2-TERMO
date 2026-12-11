@@ -26,5 +26,5 @@ if (resultado < 0.7) {
     console.log("-------------------------------------");
     console.log("RESULTADO: ABASTEÇA COM GASOLINA! ⛽");
     console.log("O preco do alcool nao compensa no momento.");
-    console.log("-------------------------------------");
+    console.log("⛽".repeat(10));
 }
