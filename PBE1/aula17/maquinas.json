@@ -1,15 +1,26 @@
 [
-    {
-        "id": 1,
-        "maquina":"Fresadora",
-        "setor": "Ferramentaria",
-        "status": "em manutencao"
-    },
-    {
-        "id": 2,
-        "maquina":"Torno",
-        "setor": "Usinagem",
-        "status": "produzindo"
-    }
-
+  { 
+    "id": 1,
+    "nome": "Torno CNC",
+    "setor": "Usinagem",
+    "status": "Operacional"
+  },
+  {
+    "id": 2,
+    "nome": "Fresadora",
+    "setor": "Usinagem",
+    "status": "Operacional"
+  },
+  {
+    "id": 3,
+    "nome": "Prensa 50T",
+    "setor": "Estampagem Pesada",
+    "status": "Em Manutencao"
+  },
+  {
+    "id": 5,
+    "nome": "Guilhotina Hidraulica",
+    "setor": "Corte",
+    "status": "Operacional"
+  }
 ]
